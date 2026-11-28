@@ -1,0 +1,6 @@
+/target
+/dist
+# Generated at runtime next to the exe
+/config.toml
+# Local development notes (machine-specific paths)
+/AGENT_PLAN.md
